@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CODETECH PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-icon">⌘</span>
+      <div>
+        <h2>CODETECH</h2>
+        <small>PRO DEVELOPER</small>
+      </div>
+    </div>
+
+    <p class="nav-label">WORKSPACE</p>
+    <button class="nav active" data-page="dashboard">▦ Dashboard</button>
+    <button class="nav" data-page="editor">⌨ Code Editor</button>
+    <button class="nav" data-page="files">▤ File Manager</button>
+    <button class="nav" data-page="terminal">▣ Terminal</button>
+
+    <div class="sidebar-bottom">
+      <span class="online-dot"></span>
+      SYSTEM ONLINE
+      <small>CODETECH PRO v2.0</small>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div>
+        <h2 id="pageTitle">Dashboard</h2>
+        <small>Developer workspace</small>
+      </div>
+      <span class="status">● ONLINE</span>
+    </header>
+
+    <!-- DASHBOARD -->
+    <section class="page active" id="dashboard">
+
+      <div class="hero">
+        <span class="eyebrow">WELCOME DEVELOPER</span>
+        <h1>CODETECH <span>PRO</span></h1>
+        <p>Your personal development workspace.</p>
+        <button class="primary" data-open="editor">OPEN CODE EDITOR →</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat-card">
+          <small>PROJECT FILES</small>
+          <h2 id="fileCount">3</h2>
+        </div>
+        <div class="stat-card">
+          <small>STORAGE</small>
+          <h2>LOCAL</h2>
+        </div>
+        <div class="stat-card">
+          <small>VERSION</small>
+          <h2>2.0</h2>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>QUICK ACCESS</h3>
+        <div class="quick-actions">
+          <button data-open="editor">⌨ Editor</button>
+          <button data-open="files">▤ Files</button>
+          <button data-open="terminal">▣ Terminal</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- EDITOR -->
+    <section class="page" id="editor">
+
+      <div class="toolbar">
+        <select id="activeFile">
+          <option value="index.html">index.html</option>
+          <option value="style.css">style.css</option>
+          <option value="script.js">script.js</option>
+        </select>
+
+        <button id="saveBtn">SAVE</button>
+        <button id="runBtn" class="run">▶ RUN</button>
+      </div>
+
+      <div class="editor-panel">
+        <div class="editor-heading">
+          <span id="editorFileName">index.html</span>
+          <span>LIVE EDITOR</span>
+        </div>
+        <textarea id="codeEditor" spellcheck="false"
+          autocapitalize="off" autocomplete="off"
+          placeholder="Write your code here..."></textarea>
+      </div>
+
+      <div class="preview-panel">
+        <div class="preview-heading">
+          <strong>LIVE PREVIEW</strong>
+          <button id="clearPreview">CLEAR</button>
+        </div>
+        <iframe id="preview" title="Code preview"
+          sandbox="allow-scripts"></iframe>
+      </div>
+
+      <p class="hint">
+        Save your files before running the project.
+      </p>
+
+    </section>
+
+    <!-- FILE MANAGER -->
+    <section class="page" id="files">
+
+      <div class="panel">
+        <div class="section-heading">
+          <h3>PROJECT FILES</h3>
+          <button id="newFileBtn" class="primary">+ NEW FILE</button>
+        </div>
+
+        <div id="fileList"></div>
+      </div>
+
+      <div class="panel">
+        <h3>FILE INFORMATION</h3>
+        <p id="fileInfo">Select a file to view its information.</p>
+      </div>
+
+    </section>
+
+    <!-- TERMINAL -->
+    <section class="page" id="terminal">
+
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span>CODETECH TERMINAL</span>
+          <button id="clearTerminal">CLEAR</button>
+        </div>
+
+        <div id="terminalOutput" class="terminal-output">
+          <p>CODETECH PRO TERMINAL v2.0</p>
+          <p>Type <span>help</span> to see available commands.</p>
+        </div>
+
+        <form id="terminalForm" class="terminal-input">
+          <span>developer@codetech:~$</span>
+          <input id="terminalCommand"
+            placeholder="Enter command..." autocomplete="off">
+        </form>
+      </div>
+
+      <p class="hint">
+        This is a simulated project terminal, not an operating-system shell.
+      </p>
+
+    </section>
+
+    <footer>
+      CYBER SHR 1K · CODETECH PRO © 2026
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
